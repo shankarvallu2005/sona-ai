@@ -17,4 +17,4 @@ def load_memory():
 def save_memory(memory):
 
     with open(MEMORY_FILE, "w") as file:
-        json.dump(memory, file, indent=4)
+        json.dump(memory, file, indent=4)  
